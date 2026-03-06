@@ -13,4 +13,4 @@ Laravel Admin Panel project.
 
 - Laravel
 - Bootstrap
-- MySQL
+- MySQL# traffic-school
